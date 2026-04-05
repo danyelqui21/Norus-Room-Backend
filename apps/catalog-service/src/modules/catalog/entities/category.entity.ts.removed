@@ -1,0 +1,8 @@
+import { Entity, Column } from 'typeorm';
+import { BaseEntity } from '@app/database';
+
+@Entity('category')
+export class Category extends BaseEntity {
+  @Column({ type: 'varchar', length: 150, unique: true })
+  name: string;
+}
